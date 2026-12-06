@@ -1,4 +1,5 @@
 {
+  "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/actions.yml"},
   "name": "cpi-us",
   "title": "US Consumer Price Index and Inflation (CPI)",
   "description": "Monthly US Consumer Price Index for All Urban Consumers (CPI-U), series CUUR0000SA0, from the US Bureau of Labor Statistics. Covers January 1913 to present. Values are U.S. city averages for all items, base period 1982–84=100. Includes a derived month-on-month inflation rate.",

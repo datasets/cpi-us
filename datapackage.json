@@ -1,8 +1,12 @@
 {
-  "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/actions.yml"},
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/actions.yml"
+  },
   "name": "cpi-us",
   "title": "US Consumer Price Index and Inflation (CPI)",
-  "description": "Monthly US Consumer Price Index for All Urban Consumers (CPI-U), series CUUR0000SA0, from the US Bureau of Labor Statistics. Covers January 1913 to present. Values are U.S. city averages for all items, base period 1982–84=100. Includes a derived month-on-month inflation rate.",
+  "description": "US prices are 34 times what they were in 1913, and they have doubled since 2000. The monthly Consumer Price Index for all urban consumers since 1913, with month-on-month inflation, from the US Bureau of Labor Statistics.",
   "sources": [
     {
       "name": "US Bureau of Labor Statistics",
@@ -59,31 +63,85 @@
   "views": [
     {
       "name": "graph",
-      "title": "Monthly Consumer Price Inflation",
-      "specType": "simple",
+      "title": "US prices are 34 times their 1913 level, and have doubled since 2000",
+      "description": "Consumer Price Index for all urban consumers (CPI-U), US city average, all items, 1982–84 = 100. Monthly, not seasonally adjusted.",
       "resources": [
         "cpiai"
       ],
+      "specType": "plot",
       "spec": {
-        "type": "column",
-        "group": "Date",
-        "series": [
-          "Inflation"
-        ]
-      }
-    },
-    {
-      "name": "graph",
-      "title": "Monthly Consumer Price Index",
-      "specType": "simple",
-      "resources": [
-        "cpiai"
-      ],
-      "spec": {
-        "type": "line",
-        "group": "Date",
-        "series": [
-          "Index"
+        "dateFields": [
+          "Date"
+        ],
+        "height": 400,
+        "marginLeft": 56,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "label": "Index (1982–84 = 100)",
+          "grid": true
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "x": "2000-01-01"
+              }
+            ],
+            "x": "x",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "areaY",
+            "x": "Date",
+            "y": "Index",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "Date",
+            "y": "Index",
+            "stroke": "#111827",
+            "tip": true
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": "2000-01-01",
+                "y": 250,
+                "label": "2000: 169"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dx": -6
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": "1913-01-01",
+                "y": 9.8,
+                "label": "1913: 9.8"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dy": -14
+          }
         ]
       }
     }

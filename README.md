@@ -9,9 +9,9 @@ them (albeit the most standard and with the longest set of data).
 
 - **Prices rose 3.7% in the year to November 2026.** The rate was 2.4% in January and February and 4.2% in May.
 - **They are 30% above January 2020** and about twice their level of January 2000.
-- **The worst inflation since 1990 was in June 2022**, when prices were 9.1% higher than a year before.
+- **Inflation in June 2022 was the worst since November 1981**, with prices 9.1% higher than a year before.
 - **Prices used to fall as well.** They rose 23.7% in the year to June 1920, then dropped 15.8% in the year to June 1921, the fastest rise and fall in this record.
-- **October 2025 is missing** in the index.
+- **October 2025 has no row**, so the monthly change shown for November 2025 covers two months.
 
 Figures quoted are as of November 2026.
 

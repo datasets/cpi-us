@@ -6,7 +6,7 @@
   },
   "name": "cpi-us",
   "title": "US Consumer Price Index and Inflation (CPI)",
-  "description": "US prices in November 2026 were 34 times what they were in 1913 and twice what they were in 2000. The monthly Consumer Price Index for all urban consumers since 1913, with month-on-month inflation, from the US Bureau of Labor Statistics.",
+  "description": "US prices in November 2026 were 34 times what they were in 1913 and about twice what they were in 2000. The monthly Consumer Price Index for all urban consumers since 1913, with month-on-month inflation, from the US Bureau of Labor Statistics.",
   "sources": [
     {
       "name": "US Bureau of Labor Statistics",
@@ -63,7 +63,7 @@
   "views": [
     {
       "name": "graph",
-      "title": "US prices in November 2026 were 34 times their 1913 level, and twice their level in 2000",
+      "title": "US prices in November 2026 were 34 times their 1913 level, and about twice their level in 2000",
       "description": "Consumer Price Index for all urban consumers (CPI-U), US city average, all items, 1982–84 = 100. Monthly, not seasonally adjusted.",
       "resources": [
         "cpiai"

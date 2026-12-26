@@ -5,6 +5,16 @@ Of Labor Bureau of Labor Statistics. This is a monthly time series from January 
 1982-84=100. Note that there are many price indices and this is only one of
 them (albeit the most standard and with the longest set of data).
 
+## What stands out
+
+- **Prices rose 3.7% in the year to November 2026.** The rate was 2.4% in January and February and 4.2% in May.
+- **They are 30% above January 2020** and about twice their level of January 2000.
+- **The worst inflation since 1990 was in June 2022**, when prices were 9.1% higher than a year before.
+- **Prices used to fall as well.** They rose 23.7% in the year to June 1920, then dropped 15.8% in the year to June 1921, the fastest rise and fall in this record.
+- **October 2025 is missing** in the index.
+
+Figures quoted are as of November 2026.
+
 ## Preparation
 
 Run the following script to get the final data at `data/` folder:

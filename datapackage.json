@@ -6,7 +6,7 @@
   },
   "name": "cpi-us",
   "title": "US Consumer Price Index and Inflation (CPI)",
-  "description": "US prices in November 2026 were 34 times what they were in 1913 and about twice what they were in 2000. The monthly Consumer Price Index for all urban consumers since 1913, with month-on-month inflation, from the US Bureau of Labor Statistics.",
+  "description": "US prices took 26 years to get back to their 1920 peak, and have risen 16-fold since. In November 2026 they were 34 times what they were in 1913. The monthly Consumer Price Index for all urban consumers since 1913, with month-on-month inflation, from the US Bureau of Labor Statistics.",
   "sources": [
     {
       "name": "US Bureau of Labor Statistics",

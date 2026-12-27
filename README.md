@@ -1,9 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/cpi-us"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Consumer Price Index for *All Urban Consumers (CPI-U)* from U.S. Department
-Of Labor Bureau of Labor Statistics. This is a monthly time series from January 1913. Values are U.S. city averages for all items and
-1982-84=100. Note that there are many price indices and this is only one of
-them (albeit the most standard and with the longest set of data).
+US prices took 26 years to get back to their 1920 peak, and have risen 16-fold since. This is the monthly Consumer Price Index for all urban consumers (CPI-U) since January 1913, from the US Bureau of Labor Statistics: U.S. city averages for all items, with 1982-84=100. It is the most standard of many US price indices and has the longest run of data.
 
 ## What stands out
 

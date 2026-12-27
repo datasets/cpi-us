@@ -28,7 +28,7 @@ python scripts/process.py
 
 ## Data
 
-Data is sourced from [bls.gov](https://api.bls.gov/publicAPI/v2/timeseries/data/) and combined with previous data from 2014 which is now outdated and requires an API for this case.
+Months from February 2014 come from the [BLS API](https://api.bls.gov/publicAPI/v2/timeseries/data/) (series CUUR0000SA0, not seasonally adjusted). Earlier months come from a saved copy of the same index in `archive/cpiai_archived.csv`.
 
 ## Data notes
 

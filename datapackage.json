@@ -52,7 +52,7 @@
           },
           {
             "name": "Inflation",
-            "description": "Monthly Consumer Price Inflation. Values are for U.S. city averages for all items.",
+            "description": "Percent change in the index from the month before, not seasonally adjusted, so it can differ from the monthly figure BLS headlines, which is seasonally adjusted. U.S. city average, all items.",
             "type": "number"
           }
         ]

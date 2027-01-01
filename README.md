@@ -12,6 +12,10 @@ US prices took 26 years to get back to their 1920 peak, and have risen 16-fold s
 
 Figures quoted are as of November 2026.
 
+## Stories from this data
+
+- [Why did US inflation rise in 2026? Almost all energy](https://datahub.io/blog/us-inflation-components): US inflation rose from 2.4% in February 2026 to 3.7% in September, and energy accounts for almost all of the rise. Gasoline cost 34% more than a year earlier. Everything else together added no more to inflation than it had in February.
+
 ## Preparation
 
 Run the following script to get the final data at `data/` folder:
